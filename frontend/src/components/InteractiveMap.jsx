@@ -314,7 +314,7 @@ const InteractiveMap = () => {
                             <span className="flex items-center">
                               <span className="truncate">{new URL(source).hostname}</span>
                               <span className="ml-1 text-blue-400">↗</span>
-                            </span>
+                        </span>
                           ) : (
                             source
                           )}
@@ -336,20 +336,20 @@ const InteractiveMap = () => {
       
       {/* Loading overlay */}
       {isLoading && (
-        <div className="absolute inset-0 bg-slate-900/50 backdrop-blur-sm flex items-center justify-center rounded-2xl">
-          <div className="text-center">
-            <motion.div
-              animate={{ 
-                rotate: 360,
-              }}
-              transition={{ 
-                duration: 20,
-                repeat: Infinity,
-                ease: "linear"
-              }}
-            >
-              <span className="text-4xl">🌍</span>
-            </motion.div>
+      <div className="absolute inset-0 bg-slate-900/50 backdrop-blur-sm flex items-center justify-center rounded-2xl">
+        <div className="text-center">
+          <motion.div
+            animate={{ 
+              rotate: 360,
+            }}
+            transition={{ 
+              duration: 20,
+              repeat: Infinity,
+              ease: "linear"
+            }}
+          >
+            <span className="text-4xl">🌍</span>
+          </motion.div>
             <p className="text-slate-300 text-lg mt-4">Loading Real-Time Data...</p>
           </div>
         </div>
@@ -377,8 +377,8 @@ const InteractiveMap = () => {
             <span className="text-4xl">📊</span>
             <p className="text-slate-300 mt-4">No incidents with location data</p>
             <p className="text-slate-400 text-sm mt-2">Try refreshing or check back later</p>
-          </div>
         </div>
+      </div>
       )}
     </div>
   );
